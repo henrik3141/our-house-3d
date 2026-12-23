@@ -10,4 +10,14 @@ A house you can walk through, fly through and play in, right in the browser. Wor
 
 The sun and moon slider changes the time of day.
 
-`index.html` is the page. The `house-*.bin` files hold the model and must stay beside it. To try it on your own computer, start a small web server in this folder (for example `python3 -m http.server`) and open the address it shows.
+## Older phones
+
+The page checks the device and takes the best version that works there:
+
+- **High**: all light effects and reflections (about 33 MB)
+- **Lite**: simpler and lighter, the same house with the same brightness (about 8 MB)
+- **Photo walk**: go from place to place and look around, works without 3D graphics
+
+The **Quality** button switches by hand and has a brightness slider. Adding `#lite`, `#high` or `#photos` to the address opens a version directly.
+
+`index.html` is the page. The `house-*.bin` files hold the model, `app-*.js` the program, `walk-*.json` and `w/` the photo walk; they must stay beside it. To try it on your own computer, start a small web server in this folder (for example `python3 -m http.server`) and open the address it shows.
